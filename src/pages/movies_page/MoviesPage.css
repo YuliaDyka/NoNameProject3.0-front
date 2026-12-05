@@ -1,0 +1,36 @@
+.movies_page{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home_link{
+    margin-left: 100px;
+}
+
+.add_movie{
+    border-radius: 5px;
+    border: 0.19rem solid rgb(145, 145, 145);
+    width: 140px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     transition: all 0.25s ease-in-out;
+}
+
+
+.add_movie:hover {
+  transform: scale(1.05);
+}
+
+.add_movie:focus,
+.add_movie:focus-visible {
+  outline: none
+}
+
+.add_movie:hover {
+  border-color: rgb(145, 145, 145);
+}

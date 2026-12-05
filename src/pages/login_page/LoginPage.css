@@ -14,7 +14,6 @@
     max-width: 500px;
     border-radius: 20px;
     background-color: rgb(193, 223, 240);
-   
 }
 
 .login_content{
@@ -31,8 +30,7 @@
     gap: 10px;
     width: 100%;
     max-width: 300px;
-    padding-bottom: 20px;
-    
+    padding-bottom: 20px; 
 }
 
 .button_box{
